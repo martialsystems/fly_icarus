@@ -33,6 +33,10 @@ def test_methods_card() -> None:
     cite = (REPO / "CITATION.cff").read_text(encoding="utf-8")
     assert "cff-version: 1.2.0" in cite
     assert "10.5281" not in cite
+    assert "science-2cf5fd6" in cite
+    assert "Grok" not in cite
+    assert "type: swh" in cite
+    assert "swh:1:snp:f0619c4c7ef5bc90965f630063cd254ce48bba58" in cite
     third = (REPO / "THIRD_PARTY.md").read_text(encoding="utf-8")
     assert "10.1016/j.cell.2026.08.015" in third
     assert "166,691" in third
