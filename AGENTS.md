@@ -1,6 +1,6 @@
 # Agent notes: fly_icarus
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Experiment 1 is a two-agent frozen-object assay. Subject: one male P1 slice (DA1 / ppk23 / LC10a live). Object: dummy body, frozen. Do not ask a population to answer this circuit question.
 

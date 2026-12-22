@@ -1,6 +1,6 @@
 # Third-party materials
 
-Original `fly_icarus` code is MIT (see `LICENSE`). That license does not relicense research data.
+Original `fly_icarus` code is MITNC-1.0 (see `LICENSE`). That license does not relicense research data.
 
 ## FlyWire / FAFB female brain
 

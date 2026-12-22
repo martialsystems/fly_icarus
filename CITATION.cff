@@ -4,7 +4,7 @@ message: If you use this locked split, cite tag science-2cf5fd6. There is no DOI
 type: software
 authors:
   - name: Martial Systems LLC
-license: MIT
+license-url: "https://github.com/martialsystems/fly_icarus/blob/main/LICENSE"
 repository-code: https://github.com/martialsystems/fly_icarus
 url: https://github.com/martialsystems/fly_icarus/tree/science-2cf5fd6
 abstract: >
