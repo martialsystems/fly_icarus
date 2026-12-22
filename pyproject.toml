@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Two-agent P1 assay: does a male P1 net treat a frozen Icarus-from-male as a female?"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Martial Systems LLC" }]
 dependencies = [
   "numpy>=1.26",
